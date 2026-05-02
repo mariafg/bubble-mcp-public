@@ -1,0 +1,37 @@
+{
+  "name": "bubble-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Bubble.io — interact with your Bubble app's Data API and workflows from Claude",
+  "main": "dist/index.js",
+  "bin": {
+    "bubble-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "bubble",
+    "bubble.io",
+    "no-code",
+    "api",
+    "model-context-protocol"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
